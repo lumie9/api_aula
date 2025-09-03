@@ -1,0 +1,11 @@
+{
+  "name": "projeto_teste",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch main.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
